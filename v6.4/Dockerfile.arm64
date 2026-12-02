@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:2f51145da260de50d7362e928c2f888e89e946630cd06e40280b4fe5ef216864
+FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:8de4e21f68ac34d8248b8705f62e6d6c073407468fb94c80c3ec6b652ac83732
 
 EXPOSE 9200 9300
 
